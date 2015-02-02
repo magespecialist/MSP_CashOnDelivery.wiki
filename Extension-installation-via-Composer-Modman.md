@@ -7,13 +7,13 @@ Add to your composer.json file this:
     ...
     "require": {
         "magento-hackathon/magento-composer-installer": "*",
-        "mmind/aoe_templatehints": "0.3.0"
+        "magespecialist/msp_cashondelivery": "1.2.5"
     },
     ....
     "repositories": [
         {
             "type": "vcs",
-            "url": "git@github.com:magemindcom/Aoe_TemplateHints.git"
+            "url": "git@github.com:magespecialist/MSP_CashOnDelivery.git"
         }
     ],
     .....
