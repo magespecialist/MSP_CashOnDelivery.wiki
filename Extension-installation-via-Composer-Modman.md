@@ -73,4 +73,4 @@ Installation for linux environment:
 
 ***
 
-Thanks to @giuseppemorelli for initial page content
+Thanks to [@giuseppemorelli](https://github.com/giuseppemorelli) for initial page content
